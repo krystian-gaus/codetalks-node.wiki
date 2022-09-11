@@ -65,4 +65,4 @@ Secret phrase:       peace payment climb rebel mercy basket spot huge vicious ba
 
 # Results
 
-The generated key pairs used in the [codetalks-node](https://gitlab.com/kgaus/codetalks-node) are summarized  [here](https://gitlab.com/kgaus/codetalks-node/-/wikis/Generated-key-pairs).
+The generated key pairs used in the [codetalks-node](https://github.com/krystian-gaus/codetalks-node) are summarized  [here](https://github.com/krystian-gaus/codetalks-node/wiki/Generated-key-pairs).
