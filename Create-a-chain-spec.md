@@ -21,7 +21,7 @@ can be set arbitrarily. The fields
 - `palletBalances`,
 - `palletSudo`
 
-need to be set according to the [generated key pairs](https://gitlab.com/kgaus/codetalks-node/-/wikis/Generated-key-pairs).
+need to be set according to the [generated key pairs](https://github.com/krystian-gaus/codetalks-node/wiki/Generated-key-pairs).
 
 Example snippet:
 ```bash
